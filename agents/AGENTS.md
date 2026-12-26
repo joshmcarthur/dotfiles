@@ -35,6 +35,7 @@ Some instructions apply only at certain moments. When a trigger below matches, r
 - Before you plan work in a git repository, and at each commit boundary or phase break: read `~/.dotfiles/agents/instructions/lore.md`
 - Before you record a significant decision: read `~/.dotfiles/agents/instructions/decision-records.md`
 - Before you create a pull request, or change its title or body: read `~/.dotfiles/agents/instructions/pull-requests.md`
+- Before you write, change or remove a test, before you open a pull request, and before you push tests to an open one: read `~/.dotfiles/agents/instructions/tests.md`
 - Before you add or change global agent instructions in `~/.dotfiles/agents/`: read `~/.dotfiles/agents/instructions/adding-instructions.md`
 - Before you present a plan that creates any file or adds a dependency: read `~/.dotfiles/agents/skills/thermo-nuclear-plan-review/SKILL.md`, review the plan against it, and put the verdict on one line in the plan
 
@@ -72,7 +73,7 @@ Only make changes that are directly required by the plan. Do not refactor surrou
 
 - Resist bloat. Aim for the least new surface area that meets the objective: files, layers, dependencies, flags. Small does not mean fewest edits. Extend the existing abstraction rather than going around it. Do not drop error handling or security checks to stay small.
 - Look for the code-judo move first: use what the framework, codebase or platform already provides.
-- Weigh each test before adding it. State in one line what it would catch. A bug fix gets a test that fails before the fix. Prefer extending an existing test. Follow the project's test conventions. If you skip tests, say why in the commit-boundary summary.
+- Maintain the test suite, do not only add to it. Tests that only prove you finished the task must not stay in a pull request. If you skip tests, say why in the commit-boundary summary.
 
 ## Phase breaks for large features
 
